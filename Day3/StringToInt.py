@@ -1,0 +1,5 @@
+string1 = input("Enter a Number:")
+print(type(string1))
+a = int(string1)
+print(a)
+print(type(a))
