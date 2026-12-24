@@ -1,10 +1,13 @@
 a = list(map(int, input().split()))
-
-seen = []
+seen = set()
+dups = set()
 for i in a:
     if i in seen:
-        print("Duplicate:", i)
-        break
-    seen.append(i)
+        dups.add(i)
+    else:
+        seen.add(i)
+
+if dups:
+    print("Duplicates:", *sorted(dups))
 else:
     print("No duplicates")
